@@ -62,5 +62,5 @@
 
 ## Confirm dialogs
 
-<img alt="Admin confirm dialogs" src="https://github.com/user-attachments/assets/fe0a21b0-8bbb-4350-bef1-ba103db07b78" />
+<img alt="Admin confirm dialogs" src="https://github.com/user-attachments/assets/0a1b9843-e269-45f7-8a0b-cb6312f73610" />
 
