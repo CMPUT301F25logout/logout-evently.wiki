@@ -20,6 +20,10 @@
 
 <img alt="Entrant join events" src="https://github.com/user-attachments/assets/daa949d0-978e-4b41-a32e-9811ca3dfc90" />
 
+## Notifications
+
+<img alt="Entrant notifications" src="https://github.com/user-attachments/assets/1c467443-cda5-4e6d-b2bb-2bf10c29eeac" />
+
 # Organizer
 
 ## Event list and overview
