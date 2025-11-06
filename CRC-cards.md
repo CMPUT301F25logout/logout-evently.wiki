@@ -19,8 +19,6 @@ Author: Ronan St. Amand ([@superaws](https://github.com/Superaws))
 - Event
 - Notification
 
----
-
 ### Class: **Organizer**
 ### Responsibilities:
 - Create events
@@ -50,6 +48,19 @@ Author: Ronan St. Amand ([@superaws](https://github.com/Superaws))
 
 ---
 
+### Class: **AccountDB**
+### Responsibilities:
+- Fetches account information from the FirestoreDB, including information about users, organizer, and Admin accounts
+- Responsible for deleting accounts
+- Responsible for storing accounts
+### Collaborators:
+- User
+- Organizer
+- Admin
+- Firestore
+
+---
+
 ### Class: **Event**
 ### Responsibilities:
 - Store event details (name, description, time, location, poster, organizer, requirements, entrant limit, selection limit)
@@ -60,17 +71,59 @@ Author: Ronan St. Amand ([@superaws](https://github.com/Superaws))
 - Organizer
 - Event
 - Notification
+- Stored in an EventDB
+
+---
+
+### Class: **EventDB**
+### Responsibilities:
+- Interacts with Firestore for fetching, storing, and destroying events
+- Each event stores the enrolled users, and their status, such as "Winner".
+### Collaborators:
+- Event
+- Organizer
+- Users
+- Firestore
 
 ---
 
 ### Class: **Notification**
 ### Responsibilites:
 - Represents self
-- Appears
+- Appears in the notification page
 - Manages opt in/out setting behaviour
 - Log messages
+- Stored in a NotificationDB
+- Each notification is linked to an event, and an event user channel (such as Winners, or Losers)
 ### Collaborators:
 - Organizer
 - Event
 - Admin
+- NotificationDB
 - User
+
+---
+
+### Class: **NotificationDB**
+### Responsibilities:
+- Interacts with Firestore for fetching, storing, and destroying notificiations
+- Fetches a user's notifcations
+- Sends an event's notification to users
+### Collaborators:
+- Notification
+- Event
+- Users
+- Firestore
+
+---
+
+### Class: **Firestore**
+### Responsibilities:
+- Contains account information
+- Contains event information
+- Contains Notifications
+### Collaborators:
+- Notification
+- Event
+- Users
+- Firestore
