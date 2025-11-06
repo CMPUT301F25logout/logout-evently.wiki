@@ -19,6 +19,8 @@ Author: Ronan St. Amand ([@superaws](https://github.com/Superaws))
 - Event
 - Notification
 
+---
+
 ### Class: **Organizer**
 ### Responsibilities:
 - Create events
