@@ -37,6 +37,6 @@ The following storyboard has the following user stories:
 
 <img width="808" height="876" alt="image" src="https://github.com/user-attachments/assets/537d7515-f614-4a4a-afc5-807c35ef67c1" />
 
-The following section has 
+# Organizer: 
 
 
