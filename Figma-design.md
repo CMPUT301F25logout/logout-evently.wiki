@@ -47,15 +47,21 @@ The following storyboard has the following user stories:
 
 # Organizer: 
 
-The following storyboard has the following user stories: 
-
-- None
-
 <img width="795" height="446" alt="image" src="https://github.com/user-attachments/assets/180ab056-b739-4798-8bdf-13e2836dc250" />
 
 The following storyboard has the following user stories: 
 
-- 
+- US 02.01.04
+- US 02.02.01 
+- US 02.02.02
+- US 02.02.03
+- US 02.04.01
+- US 02.04.02 
+- US 02.05.02
+- US 02.06.01
+- US 02.06.02
+- US 02.06.03
+- US 02.06.04
 
 <img width="811" height="707" alt="image" src="https://github.com/user-attachments/assets/742fbaae-112c-4473-bfc4-ffdb43882d2d" />
 
