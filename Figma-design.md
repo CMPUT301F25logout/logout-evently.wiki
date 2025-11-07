@@ -16,7 +16,7 @@ The following section implements the user stories below:
 
 <img width="814" height="853" alt="image" src="https://github.com/user-attachments/assets/f34a7e35-6561-42ed-b0b8-bf7e878bff3f" />
 
-# User/Organizer Storyboard:
+# User Storyboard:
 
 The following storyboard has the following user stories.
 
