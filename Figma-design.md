@@ -1,8 +1,12 @@
 # Admin Storyboard:
 <img width="827" height="1069" alt="image" src="https://github.com/user-attachments/assets/2aab4442-34ee-4e99-bee4-467db255d88b" />
 
+<img width="814" height="853" alt="image" src="https://github.com/user-attachments/assets/f34a7e35-6561-42ed-b0b8-bf7e878bff3f" />
 
 
+
+
+# TODO: Delete below
 # App Launch
 
 <img alt="App Launch screens" src="https://github.com/user-attachments/assets/659bb52a-11cb-44da-9ce5-541fa24a59bd" />
