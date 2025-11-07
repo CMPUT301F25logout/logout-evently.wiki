@@ -1,6 +1,17 @@
 # Admin Storyboard:
 
+The following section implements user stories: 
+- US 03.01.01
+- US 03.03.01
+- US 03.04.01
+- US 03.06.01
+
 <img width="827" height="1069" alt="image" src="https://github.com/user-attachments/assets/2aab4442-34ee-4e99-bee4-467db255d88b" />
+
+- US 03.02.01
+- US 03.05.01
+- US 03.06.01
+- US 03.08.01
 
 <img width="814" height="853" alt="image" src="https://github.com/user-attachments/assets/f34a7e35-6561-42ed-b0b8-bf7e878bff3f" />
 
