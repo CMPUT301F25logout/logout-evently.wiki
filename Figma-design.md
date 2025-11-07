@@ -8,6 +8,7 @@ The following section implements user stories:
 
 <img width="827" height="1069" alt="image" src="https://github.com/user-attachments/assets/2aab4442-34ee-4e99-bee4-467db255d88b" />
 
+The following section implements the user stories below: 
 - US 03.02.01
 - US 03.05.01
 - US 03.06.01
