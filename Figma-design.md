@@ -31,7 +31,11 @@ The following storyboard has the following user stories.
 - US 01.04.02
 - US 01.04.03
 
-<img width="808" height="1018" alt="image" src="https://github.com/user-attachments/assets/5f1f0d83-e4bb-4e6f-a396-0b4e30ca9786" />
+<img width="813" height="1053" alt="image" src="https://github.com/user-attachments/assets/3bf8a14b-a618-4e67-9f72-d9fab7e348bc" />
+
+The following storyboard has the following user stories: 
+
+<img width="808" height="876" alt="image" src="https://github.com/user-attachments/assets/537d7515-f614-4a4a-afc5-807c35ef67c1" />
 
 The following section has 
 
