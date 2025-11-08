@@ -6,3 +6,5 @@ Note for UML: The UML pictures were too wide to store in the wiki. The .SVG, and
 [CRC design](https://github.com/CMPUT301F25logout/logout-evently/wiki/CRC-cards)
 
 [Figma design](https://github.com/CMPUT301F25logout/logout-evently/wiki/Figma-design)
+
+[UML](https://github.com/CMPUT301F25logout/logout-evently/wiki/UML-diagram)
