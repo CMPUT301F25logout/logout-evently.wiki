@@ -1,0 +1,98 @@
+# October 10
+- Discussed overall design of the app
+- Three views/activities: End User (Entrant), Organizer, Admin
+- Entrant activity
+  - View/filter/sort events
+  - Click on event to show event page with details
+  - Enroll into event from aforementioned page
+  - View previously joined events
+  - View events for which user was selected for
+  - View events attended
+  - Accept/decline selection
+- Organizer activity
+  - Create events
+  - Edit event picture
+  - View entrants enrolled into events
+  - View entrants selected
+  - View entrants who cancelled
+- Admin activity (to be discussed later)
+- Authentication activity/page for signup login (first page a user sees if never logged in)
+- Edit profile page
+- Authentication may use local storage to persist session
+
+<img width="680" height="560" alt="image" src="https://github.com/user-attachments/assets/f61de4b5-1d51-4113-98d1-d00d6a973b9e" />
+
+# October 14
+
+Here are the questions asked by everyone:
+
+There is a requirement for the organizer where the organizer wants to export a file of entrants in CSV format. Is that the people who did not cancel after the event deadline, or did not attend.    (User acceptance/declining deadline)             (Confirm if the selected attendee has to give a yes or no to the event, will the event have to reselect winners if people say no)
+A: It’s the final list of people that have been enrolled in the event, this means after people who have said no have been reselected so that everybody that has been selected has said yes (Whether or not there is a deadline is up to us)
+
+How to break up the issues so that it includes the user stories
+A: Might want to implement it as ‘Parent Issue’ which addresses a user story and ‘Sub Issue’ which shows how we would implement the parent issue 
+
+Can All Users be admins or how exactly do we separate Admins from users?
+A: You can implement it as if there exists specific logins/users that are Admin 
+ 
+If a user says no to the attendance of an event what should happen?
+A: It should remove the declining user from the event list and resample from the pool only 1 selection/user and send the invite to them AND the new user gets an invitation that they HAVE to accept to enroll into the event before a deadline
+ 
+What type of notification should we have? Do we need to have push notifications?
+A: If it does not say in the specification, we do not need to, and can have app only notifications. 
+
+We are planning to use Figma, and Github issues. 
+
+# October 17
+
+Here are the october 17th meeting minutes:
+Meeting length: 1 hour and 30 minutes 
+Location: Cameron Library
+
+CRC Cards:  During the meeting, we decided which classes to model, and made on an outline for each class, which has been completed by Ronan.
+
+Figma: Figma has been started, and  the last remaining items related to user browsing, and notifications need to be completed. 
+
+UserStories: Everyone has been assigned 7-8 Userstories to put in Github. Everyone must assign priorities, sizes, and a completion point (Halfway, or final release).
+
+# October 21
+
+- TA advised starting the project early.
+- Follow‑up meeting set for Friday, after which we will begin to code.
+
+# October 25
+
+- Talked about modern java practices, coding standards, and coding conventions to establish
+- Coding conventions document to be established with summary of lessons
+- Everyone to build the current repo locally to ensure everything works
+- Everyone to take a look at git conventions in GIT.md
+- Tasks to be assigned to everyone by later today
+
+# November 1
+
+* Alex’s progress:  
+  * Worked on fixing authentication setup on his firebase project  
+  * Worked on integrating DB accounts with authentication  
+  * Next task to start soon: NotificationDB  
+* Chase’s progress:  
+  * Worked on firebase cloud messaging for push notifications  
+  * Worked on notifications page \+ accept/decline dialog  
+  * Next task: Cloud functions to send notifications  
+  * Next task: Organizer activity main screen  
+* Regan’s progress:  
+  * Worked on categorize events utility  
+  * Next task: Organizer screen for entrant lists (?)  
+* Ricky’s progress:  
+  * Worked on history/joined events fragment  
+  * Next task: Create event fragment  
+* Ronan’s progress:  
+  * Worked on events db integration  
+  * Next task: Finalize and test events DB  
+* Vinson’s progress:  
+  * Worked on event details screen  
+  * Next task: Addressing review comments
+
+Action items
+
+- [ ] See if it’s possible to use google sign in for emulator
+
