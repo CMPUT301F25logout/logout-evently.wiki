@@ -96,3 +96,32 @@ Action items
 
 - [ ] See if it’s possible to use google sign in for emulator
 
+# Nov 14
+
+* Biggest problems:  
+  * Unfamiliarity with architecture/promises  
+  * Blocked on foundational things needed to integrate (DB & architecture)  
+  * Schedule conflicts/lack of time  
+  * Firebase setup problems  
+    * Use GitHub CI built APK if all else fails  
+* Advice:  
+  * Try not to git add everything. Add only things that are relevant to your PR\!  
+  * Make draft PRs early  
+  * Do not use activity tests, use fragment tests instead (utilize existing tools)  
+  * Use FirebaseEmulatorTest helper method for creating additional mock accounts  
+  * Read and understand logs and share them when trying to debug issues  
+  * Use material design and components: [https://m3.material.io/components](https://m3.material.io/components)  
+* Tasks:  
+  * Alexander to finish event poster storage  
+  * Ricky to work on event filtering screen  
+  * Vinson to work on Admin activity  
+  * Regan to finish search fragment  
+  * Ronan to finish edit profile fragment and work on organizer event details
+
+Action items
+
+- [ ] Assign github issues as per tasks above  
+- [ ] Link how to do filtering (livedata) for Ricky  
+- [ ] Assign Alexander a task on Monday  
+- [ ] Overview of Architecture and Promises for everyone\!
+
