@@ -125,3 +125,19 @@ Action items
 - [ ] Assign Alexander a task on Monday  
 - [ ] Overview of Architecture and Promises for everyone\!
 
+# Nov 18
+
+* Discussed an overview of the app architecture
+  - Abstract class based design in order to promote reusability
+  - Three main activities, all extending from Architecture Activity
+  - Navigation component sets up and auto handles navigation between these components within an activity
+  - Make reusable fragments and extend from them
+* Discussed an tutorial of promises and how concurrent tasks work
+  - Small overview of experimental Promise.launch API
+* Discussed EditEventActionsFragment in detail and how to understand it
+* Discussed next tasks and guidance regarding them
+  - Admin activity work assigned to Vinson
+  - Filter functionality and brainstorming with Ricky
+  - Poster functionality discussion with Alexander
+  - Edit Profile finish up by Ronan
+  - Search functionality brainstorming with Regan
