@@ -127,6 +127,16 @@ Action items
 
 # November 18
 
+* Asked TA some questions:
+  - Does organizer need to do anything other than choose selection limit to “set the system”? - Just number
+  - Does the user need to see anything more than a generic lottery selection policy? - Just text about shuffling policy
+  - Are we graded on edge case bugs avoidance, load testing etc? - Edge cases regarding UI/UX but not load testing
+  - Are we graded on UI design? - Functionally similar to the initial mock ups
+  - Are we graded on app functionality? - CI/CD, Push notification, etc features
+  - Are we graded on responsiveness? - Reasonably responsive but not necessarily super fast
+  - What are the weights for all of these? - N/A
+
+
 * Discussed an overview of the app architecture
   - Abstract class based design in order to promote reusability
   - Three main activities, all extending from Architecture Activity
