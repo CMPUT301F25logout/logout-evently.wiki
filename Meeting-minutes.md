@@ -96,7 +96,7 @@ Action items
 
 - [ ] See if it’s possible to use google sign in for emulator
 
-# Nov 14
+# November 14
 
 * Biggest problems:  
   * Unfamiliarity with architecture/promises  
@@ -125,7 +125,7 @@ Action items
 - [ ] Assign Alexander a task on Monday  
 - [ ] Overview of Architecture and Promises for everyone\!
 
-# Nov 18
+# November 18
 
 * Discussed an overview of the app architecture
   - Abstract class based design in order to promote reusability
