@@ -8,3 +8,5 @@ Note for UML: The UML pictures were too wide to store in the wiki. The .SVG, and
 [Figma design](https://github.com/CMPUT301F25logout/logout-evently/wiki/Figma-design)
 
 [UML](https://github.com/CMPUT301F25logout/logout-evently/wiki/UML-diagram)
+
+[Meeting Minutes](https://github.com/CMPUT301F25logout/logout-evently/wiki/Meeting-minutes)
