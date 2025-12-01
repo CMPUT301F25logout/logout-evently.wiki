@@ -81,6 +81,7 @@ Author: Ronan St. Amand ([@superaws](https://github.com/Superaws))
 ### Responsibilities:
 - Interacts with Firestore for fetching, storing, and destroying events
 - Each event stores the enrolled users, and their status, such as "Winner".
+- Fetches posters for events.
 ### Collaborators:
 - Event
 - Organizer
