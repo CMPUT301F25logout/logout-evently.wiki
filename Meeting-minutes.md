@@ -151,3 +151,30 @@ Action items
   - Poster functionality discussion with Alexander
   - Edit Profile finish up by Ronan
   - Search functionality brainstorming with Regan
+
+# Nov 30, 2025 |
+## Logout Evently Sync
+Attendees: Alexander Bradley, Chase Maity, Ronan St Amand, Regan Ng, Vinson Lou, Ricky Minhas
+
+### Notes
+* Use ScrollView for event details and make map into its own dialog fragment
+* Fine/Coarse location - don’t prompt both
+* Loading inside button for long running stuff (Join waitlist)
+* Back towards sign in from register
+* Cancel login shows infinitely loading wheel
+* QR code bottom sheet could use a full horizontal share button at the bottom.
+* Fix locations still showing up even when user has left waiting list
+* Pressing the navigation buttons too fast can crash the app.
+* As an entrant I want to receive notification of when I am not chosen on the app (when I "lose" the lottery)
+* Notifications should show the event name or something! 
+* Cascading when user is deleted
+* Make sure event deletion deletes images (delete an event and open admin browse images - see if it crashes)
+* Default image in a nice imageview for events
+* Splash screen
+* Names need to be shown not emails
+
+
+### Action items
+* Check time tests failing
+* Tests for filter
+* Test with inputting and changing phone numbers manually on the UI
