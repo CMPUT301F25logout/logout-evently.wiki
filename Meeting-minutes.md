@@ -152,7 +152,7 @@ Action items
   - Edit Profile finish up by Ronan
   - Search functionality brainstorming with Regan
 
-# Nov 30, 2025 |
+# Nov 30, 2025
 ## Logout Evently Sync
 Attendees: Alexander Bradley, Chase Maity, Ronan St Amand, Regan Ng, Vinson Lou, Ricky Minhas
 
